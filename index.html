@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JS Interview Prep · Interactive Syllabus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h1>⚡ JS Prep</h1>
+      <button class="sidebar-toggle" id="sidebarClose" aria-label="Close sidebar">✕</button>
+    </div>
+    <div class="sidebar-search">
+      <input type="text" id="searchInput" placeholder="Search topics..." autocomplete="off">
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+  </aside>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <main class="main" id="mainContent">
+    <div class="top-bar">
+      <div class="breadcrumb" id="breadcrumb">JS Interview Prep</div>
+      <button class="theme-toggle" id="themeToggle">🌙 Dark</button>
+    </div>
+    <div id="contentArea"></div>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
